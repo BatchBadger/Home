@@ -1,2 +1,2 @@
 # Home
-Main landing page for the organisation
+Main landing page for BatchBadger
